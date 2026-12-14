@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Локальные настройки и секреты
+.env
+
+# Собранная статика и загрузки
+staticfiles/
+media/
+
+# Логи
+*.log
