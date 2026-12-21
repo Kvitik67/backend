@@ -13,3 +13,7 @@ media/
 
 # Логи
 *.log
+
+# Frontend
+node_modules/
+dist/
