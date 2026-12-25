@@ -17,3 +17,6 @@ media/
 # Frontend
 node_modules/
 dist/
+
+# Infra
+infra/backups/*.dump
